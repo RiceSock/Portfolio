@@ -1,0 +1,78 @@
+* {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 5px
+}
+
+title {
+    display:none;
+}
+
+h1, h3 {
+text-align: center;
+}
+
+p {
+    text-align: center;
+    padding: 10px;
+    line-height: 25px;
+}
+
+table {
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 5px;
+    margin: 0 auto;
+    flex-direction: row;
+}
+
+th, td {
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 1px;
+}
+
+th {
+    font-size: large;
+    font-weight: bold;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+}
+
+#projects {
+    text-align: center;
+}
+
+#character {
+    position: fixed;
+
+    left: 40px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 250px;
+    height: 400px;
+    
+}
+
+#aboutMe {
+    text-align: center;
+}
+
+#clickbutton {
+    border-radius: 5%;
+    border-style: inset;
+    box-shadow: black;
+    font-size: 25;
+}
+
+#clickbutton:hover {
+    background-color: gray;
+    color: white;
+}
